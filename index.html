@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Duskbyte Lens · Studio report</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="report.js"></script>
+  <script defer src="sample.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap line">
+    <h1><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><circle cx="14" cy="18" r="14" fill="#424bd8"/><circle cx="22" cy="18" r="13" fill="#98b1ff" style="mix-blend-mode:multiply"/></svg>Duskbyte <i>Lens</i></h1>
+    <div class="group"><button id="demo">Sample</button><button class="blue" id="open">Open save ↗</button></div>
+    <input type="file" id="file" accept="application/json,.json" hidden>
+  </div></header>
+  <main class="wrap">
+    <div class="intro">
+      <span id="tag"></span>
+      <h2 id="studio"></h2>
+      <p id="note" role="status"></p>
+    </div>
+    <div id="stats"></div>
+    <div class="overview">
+      <section>
+        <div class="line"><h3>Sales history</h3><select id="metric" aria-label="Sales metric"><option value="copies">Copies</option><option value="income">Receipts</option></select></div>
+        <div id="plot"></div>
+        <small id="range"></small>
+      </section>
+      <section class="spotlight">
+        <span>TOP RELEASE · BY NET</span>
+        <h3 id="winner"></h3>
+        <div id="highlight"></div>
+        <div id="story"></div>
+      </section>
+    </div>
+    <section class="catalog">
+      <div class="line"><h3>Releases</h3><div class="group">
+        <select id="sort" aria-label="Order games by"><option value="w">Latest first</option><option value="net">Highest net</option><option value="sold">Most copies</option><option value="rating">Top rated</option></select>
+        <button id="csv">↓ CSV</button>
+      </div></div>
+      <div class="table"><table>
+        <thead><tr><th>Game</th><th>Genre</th><th>Grade</th><th>Copies</th><th>Receipts</th><th>Cost</th><th>Net</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p id="empty" hidden>No releases yet. Ship a game and export another save.</p>
+    </section>
+    <footer>Net equals game receipts less production and update costs. It excludes overhead, dividends and other business income.</footer>
+  </main>
+</body>
+</html>

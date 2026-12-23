@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 460" width="1120" height="460" font-family="DejaVu Sans, sans-serif">
+<title>A sample Duskbyte studio report showing 24 weeks of sales</title>
+<rect x="0" y="0" width="1120" height="460" fill="#f3f3f0" rx="22"/>
+<text x="52" y="70" font-size="18" fill="#3945b2" font-weight="700" >D U S K B Y T E    L E N S</text>
+<text x="49" y="155" font-size="63" fill="#141e37" font-weight="500" font-family="DejaVu Serif">Pixel Peak</text>
+<text x="54" y="202" font-size="22" fill="#454c67" font-weight="500" >Week 216   /   12 releases</text>
+<text x="54" y="316" font-size="62" fill="#293ab9" font-weight="700" >$840,628</text>
+<text x="55" y="357" font-size="23" fill="#363f59" font-weight="500" >Net before overhead</text>
+<rect x="465" y="42" width="622" height="376" fill="white" rx="18"/>
+<text x="512" y="95" font-size="24" fill="#18223c" font-weight="700" >Copies per week</text>
+<rect x="513" y="136" width="529" height="1" fill="#e5e5ef" rx="0"/>
+<rect x="513" y="207" width="529" height="1" fill="#e5e5ef" rx="0"/>
+<rect x="513" y="278" width="529" height="1" fill="#e5e5ef" rx="0"/>
+<rect x="513" y="349" width="529" height="1" fill="#e5e5ef" rx="0"/>
+<path d="M513 135.7 L536 135.7 L559 135.7 L582 136.2 L605 174.8 L628 206.9 L651 233.3 L674 254.3 L697 271.7 L720 285.7 L743 297.9 L766 307.9 L789 315.7 L812 321.9 L835 327.1 L858 331.2 L881 334.5 L904 337.4 L927 339.5 L950 341.7 L973 343.1 L996 344.3 L1019 345.7 L1042 346.2 L1042 350 L513 350Z" fill="#eaedff"/>
+<path d="M513 135.7 L536 135.7 L559 135.7 L582 136.2 L605 174.8 L628 206.9 L651 233.3 L674 254.3 L697 271.7 L720 285.7 L743 297.9 L766 307.9 L789 315.7 L812 321.9 L835 327.1 L858 331.2 L881 334.5 L904 337.4 L927 339.5 L950 341.7 L973 343.1 L996 344.3 L1019 345.7 L1042 346.2" stroke="#4956d5" stroke-width="4" fill="none"/>
+<text x="512" y="390" font-size="17" fill="#444c69" font-weight="500" >24 completed weeks</text>
+<text x="902" y="390" font-size="17" fill="#444c69" font-weight="700" >Peak   900</text>
+</svg>
